@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dontreact",
+  "homepage": "https://dontreact.yashvishnoi.site",
+  "items": [
+    {
+      "name": "navbar",
+      "type": "registry:component",
+      "files": [
+        {
+          "path": "components/navbar/navbar.tsx",
+          "type": "registry:component"
+        }
+      ]
+    }
+  ]
+}

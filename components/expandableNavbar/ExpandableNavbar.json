@@ -1,0 +1,16 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "expandablenavbar",
+  "type": "registry:component",
+  "title": "Expandable Navbar",
+  "description": "A smooth animated navbar",
+  "files": [
+    {
+      "path": "./ExpandableNavbar.jsx",
+      "type": "registry:component"
+    }
+  ],
+  "dependencies": [
+    "framer-motion"
+  ]
+}
